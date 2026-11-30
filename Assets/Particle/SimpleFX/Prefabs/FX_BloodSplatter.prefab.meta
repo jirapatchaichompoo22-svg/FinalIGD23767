@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6b06f99a49d5b6145a7b054cb6d0e19b
+timeCreated: 1463710623
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 67834
+  packageName: Simple FX - Cartoon Particles
+  packageVersion: 1.2
+  assetPath: Assets/Particle/SimpleFX/Prefabs/FX_BloodSplatter.prefab
+  uploadId: 615759
