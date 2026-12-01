@@ -9,8 +9,11 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Game1.unity
-    guid: aec7dbbb521f3874192de941091d780a
+    path: Assets/Scenes/MainMenu.unity
+    guid: 560e7296a9fd7044da9e98669e1293c9
+  - enabled: 1
+    path: Assets/Scenes/LevelSelection.unity
+    guid: dce5fb37bbe455f429ace1c3c250b63f
   - enabled: 1
     path: Assets/Scenes/Win.unity
     guid: 1eb8a798445b3aa40926a5e48e14b51c
@@ -18,7 +21,7 @@ EditorBuildSettings:
     path: Assets/Scenes/GameOver.unity
     guid: 11eccd3631d428340b1efd08b87ae670
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
-    guid: 560e7296a9fd7044da9e98669e1293c9
+    path: Assets/Scenes/Game1.unity
+    guid: aec7dbbb521f3874192de941091d780a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
