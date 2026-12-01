@@ -148,14 +148,14 @@ RectTransform:
   m_GameObject: {fileID: 120434773}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 4.479, y: 4.479, z: 4.479}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 357723110}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -60.3, y: -69.99071}
+  m_AnchoredPosition: {x: -270.95532, y: -318.6623}
   m_SizeDelta: {x: 80, y: 21.8186}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &120434775
@@ -568,6 +568,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 938200a453ba33b48867d4b0342989d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameOverController
+  maxLevel: 6
+  pausePanel: {fileID: 0}
+  pauseMenu: {fileID: 0}
 --- !u!4 &1325509521
 Transform:
   m_ObjectHideFlags: 0
@@ -691,14 +694,14 @@ RectTransform:
   m_GameObject: {fileID: 1433765634}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 4.479, y: 4.479, z: 4.479}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 357723110}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 60.8, y: -69.99071}
+  m_AnchoredPosition: {x: 271.45532, y: -318.6623}
   m_SizeDelta: {x: 80, y: 21.8186}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1433765636
@@ -838,14 +841,14 @@ RectTransform:
   m_GameObject: {fileID: 1717273875}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 4.479, y: 4.479, z: 4.479}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 357723110}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.3499999, y: -34.25}
+  m_AnchoredPosition: {x: 0.69783926, y: -158.57843}
   m_SizeDelta: {x: 80, y: 21.8186}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1717273877
@@ -985,6 +988,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 472fa0ad061320e4f966b369af16891a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelSelection
+  levelButtons: []
 --- !u!4 &2048030055
 Transform:
   m_ObjectHideFlags: 0
