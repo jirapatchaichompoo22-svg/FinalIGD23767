@@ -1,7 +1,5 @@
 
-using UnityEngine;
-
-public class LevelManager : MonoBehaviour
+public static class LevelManager
 {
     public static int currentLevel = 1;
 
