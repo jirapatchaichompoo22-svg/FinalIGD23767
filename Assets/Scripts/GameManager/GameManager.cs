@@ -191,6 +191,12 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 1f;
 
         SceneManager.LoadScene(victorySceneName);
+
+        // ª≈¥≈ÁÕ°¥Ë“π∂—¥‰ª
+        LevelProgress.UnlockNextLevel();
+
+        // ‰ªÀπÈ“ Win
+        SceneManager.LoadScene("Win");
     }
 
     // ‡ª‘¥/ª‘¥ Pause

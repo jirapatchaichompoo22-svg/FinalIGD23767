@@ -3,6 +3,19 @@ using UnityEngine;
 
 public class TankShootingSystem : MonoBehaviour
 {
+    [Header("Audio Settings")]
+    public AudioSource audioSource;
+
+    [Header("Minigun Sound")]
+    public AudioClip minigunFireSound;
+    [Range(0f, 1f)]
+    public float minigunVolume = 0.7f;
+
+    [Header("Cannon Sound")]
+    public AudioClip cannonFireSound;
+    [Range(0f, 1f)]
+    public float cannonVolume = 1f;
+
     [Header("Minigun - Left Click")]
     public GameObject minigunProjectilePrefab;
     public Transform minigunFirePoint;
@@ -35,35 +48,25 @@ public class TankShootingSystem : MonoBehaviour
     {
         playerHealth = GetComponentInParent<TankHealth>();
 
-        // ใช้ GameObject หลักของรถถังเป็นเจ้าของกระสุน
         tankOwner = transform.root.gameObject;
 
         if (playerHealth != null)
-        {
             tankOwner = playerHealth.gameObject;
-        }
+
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
     }
 
     private void Update()
     {
         if (GameManager.Instance != null &&
-            GameManager.Instance.GameEnded)
-        {
+            (GameManager.Instance.GameEnded ||
+             GameManager.Instance.IsPaused))
             return;
-        }
-
-        if (GameManager.Instance != null &&
-            GameManager.Instance.IsPaused)
-        {
-            return;
-        }
 
         if (playerHealth != null && playerHealth.IsDead)
-        {
             return;
-        }
 
-        // คลิกซ้ายค้าง: Minigun
         if (Input.GetMouseButton(0) &&
             Time.time >= nextMinigunTime)
         {
@@ -71,7 +74,6 @@ public class TankShootingSystem : MonoBehaviour
             nextMinigunTime = Time.time + minigunCooldown;
         }
 
-        // คลิกขวา: Cannon
         if (Input.GetMouseButtonDown(1) &&
             Time.time >= nextCannonTime)
         {
@@ -85,9 +87,7 @@ public class TankShootingSystem : MonoBehaviour
         if (minigunProjectilePrefab == null ||
             minigunFirePoint == null)
         {
-            Debug.LogWarning(
-                "TankShootingSystem: ยังไม่ได้ตั้งค่า Minigun Prefab หรือ Fire Point!"
-            );
+            Debug.LogWarning("ยังไม่ได้ตั้งค่า Minigun Prefab หรือ Fire Point!");
             return;
         }
 
@@ -102,10 +102,7 @@ public class TankShootingSystem : MonoBehaviour
 
         if (projectile == null)
         {
-            Debug.LogError(
-                "Minigun Prefab ต้องมี TankProjectile!"
-            );
-
+            Debug.LogError("Minigun Prefab ต้องมี TankProjectile!");
             Destroy(bullet);
             return;
         }
@@ -113,16 +110,15 @@ public class TankShootingSystem : MonoBehaviour
         projectile.damage = minigunDamage;
         projectile.speed = minigunSpeed;
         projectile.targetTag = "Enemy";
-
-        // กำหนดเจ้าของกระสุน
         projectile.SetOwner(tankOwner);
 
-        // เล่น Effect ปากกระบอก Minigun
         SpawnFireEffect(
             minigunFireEffectPrefab,
             minigunFirePoint,
             minigunEffectLifetime
         );
+
+        PlayFireSound(minigunFireSound, minigunVolume);
     }
 
     private void ShootCannon()
@@ -130,9 +126,7 @@ public class TankShootingSystem : MonoBehaviour
         if (cannonProjectilePrefab == null ||
             cannonFirePoint == null)
         {
-            Debug.LogWarning(
-                "TankShootingSystem: ยังไม่ได้ตั้งค่า Cannon Prefab หรือ Fire Point!"
-            );
+            Debug.LogWarning("ยังไม่ได้ตั้งค่า Cannon Prefab หรือ Fire Point!");
             return;
         }
 
@@ -147,29 +141,32 @@ public class TankShootingSystem : MonoBehaviour
 
         if (projectile == null)
         {
-            Debug.LogError(
-                "Cannon Prefab ต้องมี TankShellProjectile!"
-            );
-
+            Debug.LogError("Cannon Prefab ต้องมี TankShellProjectile!");
             Destroy(shell);
             return;
         }
 
         projectile.damage = cannonDamage;
         projectile.speed = cannonSpeed;
-
-        // กำหนดเจ้าของกระสุน
         projectile.SetOwner(tankOwner);
 
-        // เล่น Effect ปากกระบอก Cannon
         SpawnFireEffect(
             cannonFireEffectPrefab,
             cannonFirePoint,
             cannonEffectLifetime
         );
+
+        PlayFireSound(cannonFireSound, cannonVolume);
     }
 
-    // ระบบสร้าง Effect ตอนยิง
+    private void PlayFireSound(AudioClip clip, float volume)
+    {
+        if (audioSource == null || clip == null)
+            return;
+
+        audioSource.PlayOneShot(clip, volume);
+    }
+
     private void SpawnFireEffect(
         GameObject effectPrefab,
         Transform firePoint,
@@ -184,10 +181,7 @@ public class TankShootingSystem : MonoBehaviour
             firePoint.rotation
         );
 
-        // ลบ Effect หลังจากเล่นเสร็จ
         if (lifetime > 0f)
-        {
             Destroy(effect, lifetime);
-        }
     }
 }

@@ -6,11 +6,31 @@ public class GameOverController : MonoBehaviour
 {
     public int maxLevel = 6;
 
-    public void Retry()
+    [Header("Pause Settings")]
+    public GameObject pausePanel;
+    public GameObject pauseMenu;
+
+    // Resume เกม
+    public void ResumeGame()
     {
-        LoadLevel(1);
+        Time.timeScale = 1f;
+
+        if (pausePanel != null)
+            pausePanel.SetActive(false);
+
+        if (pauseMenu != null)
+            pauseMenu.SetActive(false);
+
+        Debug.Log("Resume Game!");
     }
 
+    // Retry กลับไปเริ่ม Scene เดิมที่เล่นก่อน GameOver
+    public void Retry()
+    {
+        LoadLevel(LevelManager.currentLevel);
+    }
+
+    // ไปด่านถัดไป
     public void NextLevel()
     {
         int nextLevel = LevelManager.currentLevel + 1;
@@ -24,6 +44,7 @@ public class GameOverController : MonoBehaviour
         LoadLevel(nextLevel);
     }
 
+    // โหลด Scene
     private void LoadLevel(int level)
     {
         Time.timeScale = 1f;
@@ -32,7 +53,7 @@ public class GameOverController : MonoBehaviour
 
         if (Application.CanStreamedLevelBeLoaded(sceneName))
         {
-            SceneManager.LoadScene(sceneName);
+            SceneManager.LoadScene(sceneName, LoadSceneMode.Single);
         }
         else
         {
@@ -40,15 +61,19 @@ public class GameOverController : MonoBehaviour
         }
     }
 
+    // กลับหน้า Main Menu
     public void MainMenu()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("MainMenu");
     }
 
+    // ออกจากเกม
     public void ExitGame()
     {
         Time.timeScale = 1f;
         Application.Quit();
+
+        Debug.Log("Quit Game");
     }
 }

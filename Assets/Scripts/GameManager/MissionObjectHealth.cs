@@ -27,6 +27,19 @@ public class MissionObjectHealth : MonoBehaviour
     public Vector3 deathEffectOffset = new Vector3(0f, 0.5f, 0f);
     public float deathEffectLifetime = 4f;
 
+    [Header("Sound Effects")]
+    public AudioSource audioSource;
+
+    [Header("Hit Sound")]
+    public AudioClip hitSound;
+    [Range(0f, 1f)]
+    public float hitVolume = 0.8f;
+
+    [Header("Death Sound")]
+    public AudioClip deathSound;
+    [Range(0f, 1f)]
+    public float deathVolume = 1f;
+
     [Header("Mission Clear Delay")]
     public float missionClearDelay = 5f;
 
@@ -58,6 +71,9 @@ public class MissionObjectHealth : MonoBehaviour
 
         if (objectRigidbody == null)
             objectRigidbody = GetComponent<Rigidbody>();
+
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
 
         objectColliders = GetComponentsInChildren<Collider>(true);
 
@@ -124,8 +140,30 @@ public class MissionObjectHealth : MonoBehaviour
 
     private void PlayHitFeedback()
     {
+        PlaySound(hitSound, hitVolume);
+
         StartWhiteFlash();
         PlayBounce();
+    }
+
+    // เล่นเสียง
+    private void PlaySound(AudioClip clip, float volume)
+    {
+        if (clip == null)
+            return;
+
+        if (audioSource != null)
+        {
+            audioSource.PlayOneShot(clip, volume);
+        }
+        else
+        {
+            AudioSource.PlayClipAtPoint(
+                clip,
+                transform.position,
+                volume
+            );
+        }
     }
 
     // White Flash
@@ -249,6 +287,9 @@ public class MissionObjectHealth : MonoBehaviour
 
         // สร้าง Effect ระเบิดทันที
         SpawnDeathEffect();
+
+        // เล่นเสียงตอนถูกทำลาย
+        PlaySound(deathSound, deathVolume);
 
         // ปิด Renderer เพื่อซ่อน Object
         foreach (Renderer rend in objectRenderers)
