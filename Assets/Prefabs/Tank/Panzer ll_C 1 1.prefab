@@ -1123,6 +1123,7 @@ GameObject:
   - component: {fileID: 7281279436623900193}
   - component: {fileID: 6785596449299204773}
   - component: {fileID: 6539843234106764890}
+  - component: {fileID: 4970844807862472619}
   m_Layer: 0
   m_Name: Panzer ll_C 1 1
   m_TagString: Player
@@ -1235,6 +1236,11 @@ MonoBehaviour:
   rotateSpeed: 80
   stoppedTurnDelay: 1
   turnAccelerationTime: 2
+  engineAudio: {fileID: 0}
+  engineVolume: 0.5
+  enginePitchMin: 0.8
+  enginePitchMax: 1.3
+  enginePitchChangeSpeed: 2
 --- !u!114 &7281279436623900193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1255,9 +1261,9 @@ MonoBehaviour:
   deathEffectPrefab: {fileID: 0}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
-  hitSound: {fileID: 0}
-  deathSound: {fileID: 0}
-  soundVolume: 1
+  hitSound: {fileID: 8300000, guid: 6d1e254ac90f2ce4f846c60e11863c0c, type: 3}
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
+  soundVolume: 0.104
 --- !u!114 &6785596449299204773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1287,6 +1293,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f079f999f3997a46abdeac89d829724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TankShootingSystem
+  audioSource: {fileID: 0}
+  minigunFireSound: {fileID: 8300000, guid: 9f8f435f3176a4e419b23d65ee4ed927, type: 3}
+  minigunVolume: 0.115
+  cannonFireSound: {fileID: 8300000, guid: dcea03e30284b1542ac3a249df5a7790, type: 3}
+  cannonVolume: 0.163
   minigunProjectilePrefab: {fileID: 2537179248191306366, guid: af3dc263845beec46aa809c0e2e965f7, type: 3}
   minigunFirePoint: {fileID: 7649262085204986495}
   minigunCooldown: 0.4
@@ -1301,6 +1312,103 @@ MonoBehaviour:
   cannonSpeed: 20
   cannonFireEffectPrefab: {fileID: 0}
   cannonEffectLifetime: 1
+--- !u!82 &4970844807862472619
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4597645390873609346}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &4784399340337238445
 GameObject:
   m_ObjectHideFlags: 0

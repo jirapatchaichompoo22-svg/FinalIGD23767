@@ -236,6 +236,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1092469976}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1092469977}
   m_SourcePrefab: {fileID: 100100000, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
 --- !u!1001 &15779682
 PrefabInstance:
@@ -362,6 +365,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 855445519}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 855445520}
   m_SourcePrefab: {fileID: 100100000, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
 --- !u!1001 &119122209
 PrefabInstance:
@@ -425,6 +431,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 328141244}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 328141245}
   m_SourcePrefab: {fileID: 100100000, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
 --- !u!1 &122422990
 GameObject:
@@ -1210,13 +1219,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.234
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &328141244
@@ -1240,6 +1249,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &328141245
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 328141241}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &357247539
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2067,6 +2173,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1545828264}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1545828265}
   m_SourcePrefab: {fileID: 100100000, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
 --- !u!1 &683222354 stripped
 GameObject:
@@ -2093,13 +2202,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.222
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &683222357
@@ -2123,6 +2232,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &683222358
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683222354}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &688372611 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a3c0fe5fb8014dc4f9ccb6df0f4dab2c, type: 3}
@@ -2295,6 +2501,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1185200701}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1185200702}
   m_SourcePrefab: {fileID: 100100000, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
 --- !u!1001 &756058911
 PrefabInstance:
@@ -2529,6 +2738,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d2eb86e985a91d5418f3004b1e5d7ded, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2143203256}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d2eb86e985a91d5418f3004b1e5d7ded, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2143203257}
   m_SourcePrefab: {fileID: 100100000, guid: d2eb86e985a91d5418f3004b1e5d7ded, type: 3}
 --- !u!1 &855445516 stripped
 GameObject:
@@ -2555,13 +2767,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.222
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &855445519
@@ -2585,6 +2797,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &855445520
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 855445516}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &858385621
 GameObject:
   m_ObjectHideFlags: 0
@@ -2881,6 +3190,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1511326635}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1511326636}
   m_SourcePrefab: {fileID: 100100000, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
 --- !u!1001 &1023037502
 PrefabInstance:
@@ -2963,13 +3275,29 @@ PrefabInstance:
       value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: cannonVolume
+      value: 0.115
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       propertyPath: minigunSpeed
       value: 45
       objectReference: {fileID: 0}
     - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: minigunVolume
+      value: 0.121
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: cannonFireSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f5a1f69faa4e61045a0cd3514de8793b, type: 3}
+    - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       propertyPath: minigunCooldown
       value: 0.2
       objectReference: {fileID: 0}
+    - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: minigunFireSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 9f8f435f3176a4e419b23d65ee4ed927, type: 3}
     - target: {fileID: 6539843234106764890, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       propertyPath: cannonFireEffectPrefab
       value: 
@@ -2979,8 +3307,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 160796, guid: b955daae02e019d45a8fb68cfd843784, type: 3}
     - target: {fileID: 7281279436623900193, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 6d1e254ac90f2ce4f846c60e11863c0c, type: 3}
+    - target: {fileID: 7281279436623900193, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       propertyPath: maxHealth
-      value: 200
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 7281279436623900193, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: deathSound
+      value: 
+      objectReference: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
+    - target: {fileID: 7281279436623900193, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      propertyPath: soundVolume
+      value: 0.109
       objectReference: {fileID: 0}
     - target: {fileID: 7281279436623900193, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       propertyPath: deathEffectPrefab
@@ -3000,6 +3340,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4597645390873609346, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1915579116}
+    - targetCorrespondingSourceObject: {fileID: 4597645390873609346, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1915579123}
   m_SourcePrefab: {fileID: 100100000, guid: b027976afe18c694990bf1eeaaad444d, type: 3}
 --- !u!1 &1023544903
 GameObject:
@@ -3118,6 +3461,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 683222357}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 683222358}
   m_SourcePrefab: {fileID: 100100000, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
 --- !u!1 &1092469973 stripped
 GameObject:
@@ -3144,13 +3490,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.222
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &1092469976
@@ -3174,6 +3520,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &1092469977
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092469973}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1123974408
 GameObject:
   m_ObjectHideFlags: 0
@@ -3433,15 +3876,112 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.222
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
+--- !u!82 &1185200702
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1185200698}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1218280030
 GameObject:
   m_ObjectHideFlags: 0
@@ -3769,6 +4309,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1565823660}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1565823661}
   m_SourcePrefab: {fileID: 100100000, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
 --- !u!1001 &1314545756
 PrefabInstance:
@@ -3832,6 +4375,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1314545758}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1314545760}
   m_SourcePrefab: {fileID: 100100000, guid: 8d35f136e7e77fd47abb8eda955aedcf, type: 3}
 --- !u!1 &1314545757 stripped
 GameObject:
@@ -3879,15 +4425,112 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.222
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
+--- !u!82 &1314545760
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314545757}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1418999167
 GameObject:
   m_ObjectHideFlags: 0
@@ -4401,13 +5044,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.21
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &1511326635
@@ -4431,6 +5074,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &1511326636
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511326632}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1522637266
 GameObject:
   m_ObjectHideFlags: 0
@@ -4593,13 +5333,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.234
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &1545828264
@@ -4623,6 +5363,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &1545828265
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1545828261}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1565823657 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ba05f23116ddbae4ba805c51cf13867d, type: 3}
@@ -4669,15 +5506,112 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.198
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
+--- !u!82 &1565823661
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1565823657}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1600574544
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5213,6 +6147,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1816957743}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1816957745}
   m_SourcePrefab: {fileID: 100100000, guid: e6aa838c4ab0050459bc42f2c15576fc, type: 3}
 --- !u!1 &1816957742 stripped
 GameObject:
@@ -5260,15 +6197,112 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.246
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
+--- !u!82 &1816957745
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816957742}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1831258434
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5456,6 +6490,103 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!82 &1915579123
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1915579114}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1934400432
 GameObject:
   m_ObjectHideFlags: 0
@@ -6310,13 +7441,13 @@ MonoBehaviour:
   usePhysicsBounce: 0
   objectRigidbody: {fileID: 0}
   bounceForce: 2
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 191186, guid: 079954accd64b32419ec069129c81273, type: 3}
   deathEffectOffset: {x: 0, y: 0.5, z: 0}
   deathEffectLifetime: 4
   audioSource: {fileID: 0}
-  hitSound: {fileID: 0}
-  hitVolume: 0.8
-  deathSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 1b07549dceef609449ee09ccdcc7e626, type: 3}
+  hitVolume: 0.246
+  deathSound: {fileID: 8300000, guid: ba5032a8de8d0b14687931e6ad565722, type: 3}
   deathVolume: 1
   missionClearDelay: 5
 --- !u!65 &2143203256
@@ -6340,6 +7471,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 6, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &2143203257
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143203253}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
