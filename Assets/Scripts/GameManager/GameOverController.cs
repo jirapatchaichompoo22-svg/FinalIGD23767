@@ -4,13 +4,11 @@ using UnityEngine.SceneManagement;
 
 public class GameOverController : MonoBehaviour
 {
-    // Retry ด่านปัจจุบัน
+    // Retry กลับไปเริ่ม Game1 ใหม่
     public void Retry()
     {
         Time.timeScale = 1f;
-
-        string currentScene = SceneManager.GetActiveScene().name;
-        SceneManager.LoadScene(currentScene);
+        SceneManager.LoadScene("Game1");
     }
 
     // ไปด่านถัดไป
@@ -18,30 +16,25 @@ public class GameOverController : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        string currentScene = SceneManager.GetActiveScene().name;
+        int nextLevel = LevelManager.currentLevel + 1;
+        string nextScene = "Game" + nextLevel;
 
-        if (currentScene.StartsWith("Game"))
+        if (Application.CanStreamedLevelBeLoaded(nextScene))
         {
-            int currentLevel = int.Parse(currentScene.Replace("Game", ""));
-            int nextLevel = currentLevel + 1;
-
-            string nextScene = "Game" + nextLevel;
-
-            if (Application.CanStreamedLevelBeLoaded(nextScene))
-            {
-                SceneManager.LoadScene(nextScene);
-            }
-            else
-            {
-                Debug.Log("ไม่มี Scene ด่านถัดไป: " + nextScene);
-            }
+            LevelManager.SetLevel(nextLevel);
+            SceneManager.LoadScene(nextScene);
+        }
+        else
+        {
+            Debug.Log("ไม่มีด่านถัดไป: " + nextScene);
         }
     }
 
-    // กลับหน้า Main Menu
+    // กลับหน้าเมนู
     public void MainMenu()
     {
         Time.timeScale = 1f;
+        LevelManager.SetLevel(1);
         SceneManager.LoadScene("MainMenu");
     }
 }
